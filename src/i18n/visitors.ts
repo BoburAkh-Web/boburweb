@@ -66,7 +66,7 @@ const uz: VisitorContent = {
   privacy: "Faqat ismingiz va sayt tili saqlanadi. Buni o‘tkazib yuborsangiz ham tashrifingiz hisoblanadi.",
   ownerLink: "Tashrifchilar ro‘yxati",
   authTitle: "Shaxsiy tashrifchilar ro‘yxatingiz",
-  authBody: "Tashrifchilar ulashgan ismlarni ko‘rish uchun Bobur’s egalik hisobi bilan kiring.",
+  authBody: "Tashrifchilar ulashgan ismlarni ko‘rish uchun Bobur’ning egalik hisobi bilan kiring.",
   continueGoogle: "Google orqali davom etish",
   continueLovable: "Lovable orqali davom etish",
   authError: "Kirish yakunlanmadi. Qayta urinib ko‘ring.",
@@ -78,7 +78,7 @@ const uz: VisitorContent = {
   backHome: "Portfolioga qaytish",
   signOut: "Chiqish",
   languageLabel: "Sayt tili",
-  onlyOwner: "Bu sahifa faqat Bobur’s egalik hisobi uchun.",
+  onlyOwner: "Bu sahifa faqat Bobur’ning egalik hisobi uchun.",
 };
 
 const ru: VisitorContent = {
