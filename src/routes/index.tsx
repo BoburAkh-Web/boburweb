@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion, useReducedMotion, useScroll, useTransform, useMotionValue, useSpring, useInView, animate, AnimatePresence, type Variants } from "framer-motion";
 import { useEffect, useRef, useState, type ReactNode, type MouseEvent } from "react";
 import { icons, ArrowUpRight, Github, Mail, Send, Moon, Sun, ExternalLink, MapPin, Menu, X, MessageCircleQuestion, Clock, Check } from "lucide-react";
@@ -9,6 +9,8 @@ import { Textarea } from "@/components/ui/textarea";
 import { heroStack, profile, projects, skills, yearsExperience, type Project } from "@/data/portfolio";
 import heroImage from "@/assets/hero-dev-real.png.asset.json";
 import { PortfolioChat, openPortfolioChat } from "@/components/PortfolioChat";
+import { VisitorCheckin } from "@/components/VisitorCheckin";
+import { visitorContent } from "@/i18n/visitors";
 import { LangProvider, useLang } from "@/i18n/LangProvider";
 import { LANGS } from "@/i18n/translations";
 import { help } from "@/i18n/audiences";
@@ -902,10 +904,13 @@ function Index() {
 }
 
 function Footer() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   return (
-    <footer className="border-t border-border px-6 py-8 text-center text-sm text-muted-foreground">
-      {t.footer(profile.name, t.location)}
+    <footer className="flex flex-col items-center gap-3 border-t border-border px-6 py-8 text-center text-sm text-muted-foreground">
+      <p>{t.footer(profile.name, t.location)}</p>
+      <Link to="/visitors" className="text-xs underline-offset-4 transition-colors hover:text-highlight hover:underline">
+        {visitorContent[lang].ownerLink}
+      </Link>
     </footer>
   );
 }
@@ -927,6 +932,7 @@ function Page() {
       <ResumeSection />
       <Pricing />
       <Contact />
+      <VisitorCheckin />
       <PortfolioChat />
       <Footer />
     </main>

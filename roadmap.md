@@ -7,6 +7,8 @@
 - Second motion pass: splash wordmark that lifts away once per visit, thin lime scroll-progress bar, lime spotlight trailing the cursor, headline that types and cycles the role (EN/UZ/RU), menu underline that slides to the hovered/active section, lime line drawn under every section title, Resume timeline line fills as you scroll it, contact fields glow lime on focus.
 - Pricing section (05 — Pricing, between Resume and Contact): three "starting from" cards in USD — Landing Page from $150 (~1 week), Business Website from $300 (2–3 weeks, highlighted), Web App/Platform from $600 (1 month+) — each with included features, a note that final price depends on the project, and a "Get a free estimate" button to #contact. FAQ pricing answer in EN/UZ/RU now quotes the starting prices; the old "never quote rates" test was replaced with one asserting the published prices.
 
+- Visitor insights: built-in Analytics supplies visit counts; a name-only check-in in EN/UZ/RU saves voluntary visitor names to Lovable Cloud. `/visitors` is an owner-only list behind Google/Lovable sign-in, with server-side role checks.
+
 ## Waiting on Bobur
 - Confirmation of the pricing numbers — $150 / $300 / $600 starting prices, timelines and included features are my suggested defaults, not his stated rates.
 - EasyCoddy's real live URL (card still links to the old CodeKids page).

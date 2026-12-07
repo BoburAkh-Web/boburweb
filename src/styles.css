@@ -35,6 +35,9 @@
   --color-lime-soft: var(--lime-soft);
   --color-highlight: var(--highlight);
   --color-glass: var(--glass);
+  --color-google: var(--google-button);
+  --color-google-foreground: var(--google-button-foreground);
+  --color-google-border: var(--google-button-border);
 }
 
 /* Light theme */
@@ -65,6 +68,9 @@
   --lime-soft: oklch(0.93 0.19 128 / 55%);
   --glass: oklch(1 0 0 / 65%);
   --glow: oklch(0.93 0.19 128 / 55%);
+  --google-button: #ffffff;
+  --google-button-foreground: #1f1f1f;
+  --google-button-border: #747775;
 }
 
 /* Dark theme (default) */
@@ -90,6 +96,9 @@
   --lime-soft: oklch(0.93 0.19 128 / 14%);
   --glass: oklch(0.25 0.03 155 / 60%);
   --glow: oklch(0.93 0.19 128 / 28%);
+  --google-button: #131314;
+  --google-button-foreground: #e3e3e3;
+  --google-button-border: #8e918f;
 }
 
 @layer base {
